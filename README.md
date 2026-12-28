@@ -7,6 +7,8 @@ Design surfaces with prescribed Gaussian curvature via circle packing Ricci flow
 Based on: S. Kaji and J. Zhang, *Free-form Design of Discrete Architectural Surfaces by use of Circle Packing*, [arXiv:2103.07584](https://arxiv.org/abs/2103.07584).
 Original Ricci flow code by [Harrison Chapman](https://github.com/hchapman/ricci-flow).
 
+![Discrete circle-packing Ricci flow scheme: triangulated surface, vertex circle packing, conformal factor update driving Gaussian curvature toward target curvature, and 3D embedding](assets/scheme.svg)
+
 ## Ricci Flow Lab
 
 **[Try here](https://shizuo-kaji.github.io/ricci_flow/)**
