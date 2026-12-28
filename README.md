@@ -9,6 +9,19 @@ Original Ricci flow code by [Harrison Chapman](https://github.com/hchapman/ricci
 
 ![Discrete circle-packing Ricci flow scheme: triangulated surface, vertex circle packing, conformal factor update driving Gaussian curvature toward target curvature, and 3D embedding](assets/scheme.svg)
 
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| [ricci/](ricci/) | Python package |
+| [assets/](assets/) | README figure |
+| [examples.ipynb](examples.ipynb) and [constant_curvature_example.ipynb](constant_curvature_example.ipynb) | Worked examples |
+| [demo/](demo/) | Sample meshes and curvature data for the notebooks and tests |
+| [web/](web/) | Interactive demo and its bundled meshes |
+| [tests/](tests/) | Python and JavaScript tests |
+
+Keep unpublished data and experiments in `_local/`. Git ignores this directory and the example outputs `result/` and `result.ply`. All inputs for the examples and tests are included in the repository.
+
 ## Ricci Flow Lab
 
 **[Try here](https://shizuo-kaji.github.io/ricci_flow/)**

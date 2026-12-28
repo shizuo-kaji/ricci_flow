@@ -1,0 +1,21 @@
+# Unpublished work and machine-specific settings
+/_local/
+/research/
+/.claude/settings.local.json
+.DS_Store
+desktop.ini
+
+# Outputs from the examples
+/result/
+/result.ply
+/dome_result.ply
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+*.egg-info/
+/build/
+/dist/
