@@ -1,7 +1,9 @@
 # Unpublished work and machine-specific settings
-/_local/
 /research/
-/.claude/settings.local.json
+/.claude/
+AGENTS.md
+agents.md
+HANDOFF.md
 .DS_Store
 desktop.ini
 

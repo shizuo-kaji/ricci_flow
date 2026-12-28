@@ -20,7 +20,7 @@ Original Ricci flow code by [Harrison Chapman](https://github.com/hchapman/ricci
 | [web/](web/) | Interactive demo and its bundled meshes |
 | [tests/](tests/) | Python and JavaScript tests |
 
-Keep unpublished data and experiments in `_local/`. Git ignores this directory and the example outputs `result/` and `result.ply`. All inputs for the examples and tests are included in the repository.
+Keep unpublished data and experiments in `research/`. Git ignores this directory and the example outputs `result/` and `result.ply`. All inputs for the examples and tests are included in the repository.
 
 ## Ricci Flow Lab
 
